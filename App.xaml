@@ -1,0 +1,22 @@
+﻿<Application x:Class="Wpf_Automated_Bingo.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Wpf_Automated_Bingo"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        
+        <Button x:Key="CustomButtonTemplate" x:Name="ButtonTemplate" >
+            <Button.Template>
+            <ControlTemplate TargetType="Button">
+                <Border Background="{TemplateBinding Background}"
+BorderBrush="{TemplateBinding BorderBrush}"
+BorderThickness="{TemplateBinding BorderThickness}"
+CornerRadius="50">
+                    <ContentPresenter HorizontalAlignment="Center"
+VerticalAlignment="Center"/>
+                </Border>
+            </ControlTemplate>
+        </Button.Template>
+            </Button>
+    </Application.Resources>
+</Application>

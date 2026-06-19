@@ -1,0 +1,9 @@
+/* Visual Studio Settings File */
+{
+  "copilot.general.chat.quotaWarningThresholdPercentage": 90,
+  "copilot.general.debugger.exceptionAnalysisAllowAutomaticEdits": true,
+  "copilot.general.chat.enableToolSessions": true,
+  "copilot.general.chat.autoAttachActiveDocument": true,
+  "copilot.general.chat.planOutputDirectory": "C:\\Users\\renau\\Dropbox\\My PC (LAPTOP-PDEM87H4)\\Documents",
+  "copilot.general.chat.autoSelectRefinementMode": true
+}
